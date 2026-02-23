@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cart | Delicious Recipes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/cart-style.css" />
+</head>
+<body>
+  <div class="container py-5">
+    <h2 class="mb-4 text-center text-primary">🛒 Your Cart</h2>
+    <ul id="cartItems" class="list-group mb-4 shadow-sm"></ul>
+
+    <!-- 🔹 Payment Method -->
+    <div class="mb-3">
+      <label for="paymentMethod" class="form-label fw-bold">💳 Select Payment Method:</label>
+      <select id="paymentMethod" class="form-select shadow-sm">
+        <option value="" selected disabled>-- Choose Payment Method --</option>
+        <option value="Cash on Delivery">💵 Cash on Delivery</option>
+        <option value="Bkash">📱 bKash</option>
+        <option value="Nagad">📱 Nagad</option>
+        <option value="Rocket">📱 Rocket</option>
+        <option value="Card">💳 Debit/Credit Card</option>
+      </select>
+    </div>
+
+    <div class="text-center">
+      <button id="orderNow" class="btn btn-success btn-lg">✅ Place Order</button>
+    </div>
+
+    <div id="receiptSection" class="mt-4"></div>
+  </div>
+
+  <div class="footer-container">
+    <a href="javascript:history.back()" class="btn-secondary">Go Back</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social-icons">
+      <a href="#" class="fab fa-facebook-f" title="Facebook"></a>
+      <a href="#" class="fab fa-twitter" title="Twitter"></a>
+      <a href="#" class="fab fa-instagram" title="Instagram"></a>
+      <a href="#" class="fab fa-linkedin-in" title="LinkedIn"></a>
+    </div>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">About Us</a>
+    </div>
+    <p>&copy; 2025 Delicious Food | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/cart-script.js"></script>
+</body>
+</html>
